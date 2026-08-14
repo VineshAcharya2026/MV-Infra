@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/Button";
 export function HeroSection() {
   return (
     <section className="relative pt-[var(--header-height)] md:pt-[var(--header-height-md)]">
-      <div className="relative h-[420px] md:h-[620px]">
+      <div className="relative h-[340px] md:h-[480px]">
         <Image
           src={homepageImages.hero}
           alt="MV Infrastructure Solutions — construction and waterproofing projects"
@@ -31,7 +31,7 @@ export function HeroSection() {
             <p className="mx-auto mt-4 max-w-xl text-sm font-light text-white/85 md:text-base">
               {company.tagline}
             </p>
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
               <Button href="/services" variant="gold">
                 Explore Services
               </Button>

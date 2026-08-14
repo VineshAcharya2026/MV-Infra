@@ -19,7 +19,7 @@ export function PortfolioSection() {
   return (
     <section className="relative bg-navy">
       <CurvedWaveDivider fill="#ffffff" />
-      <div className="section-padding !py-16 md:!py-20">
+      <div className="section-padding !py-12 md:!py-14">
         <div className="container-main">
           <ScrollReveal className="mx-auto text-center">
             <SectionTitle
@@ -32,7 +32,7 @@ export function PortfolioSection() {
                 </>
               }
             />
-            <p className="mx-auto mb-10 max-w-2xl text-center leading-relaxed text-white/75">
+            <p className="mx-auto mb-8 max-w-2xl text-center leading-relaxed text-white/75">
               {company.portfolioIntro}
             </p>
           </ScrollReveal>
@@ -48,12 +48,12 @@ export function PortfolioSection() {
             navigation
             pagination={{ clickable: true }}
             autoplay={{ delay: 4000, disableOnInteraction: false }}
-            className="pb-12"
+            className="pb-8"
           >
             {completed.map((project) => (
               <SwiperSlide key={project.id}>
                 <div className="card-elegant group overflow-hidden !border-white/10 !bg-white/5 !shadow-none backdrop-blur-sm">
-                  <div className="relative h-64 overflow-hidden rounded-t-xl">
+                  <div className="relative h-52 overflow-hidden rounded-t-xl">
                     <Image
                       src={project.image}
                       alt={project.title}

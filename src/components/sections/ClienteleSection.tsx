@@ -19,10 +19,10 @@ export function ClienteleSection() {
           />
         </ScrollReveal>
 
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
           {clienteleNames.map((name, i) => (
             <ScrollReveal key={name} delay={i * 0.05}>
-              <div className="card-elegant flex h-20 items-center justify-center p-4 text-center transition-colors hover:border-gold/40">
+              <div className="card-elegant flex h-16 items-center justify-center p-3 text-center transition-colors hover:border-gold/40">
                 <span className="text-xs font-medium text-graphite/60">
                   {name}
                 </span>
@@ -31,7 +31,7 @@ export function ClienteleSection() {
           ))}
         </div>
 
-        <div className="mt-10 text-center">
+        <div className="mt-6 text-center">
           <Button href="/clientele" variant="outline">
             View more
           </Button>

@@ -19,12 +19,12 @@ export function ServicesSection() {
           />
         </ScrollReveal>
 
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, i) => (
             <ScrollReveal key={service.id} delay={i * 0.08}>
               <div className="card-elegant group overflow-hidden transition-transform duration-300 hover:-translate-y-0.5">
-                <div className="relative m-3 overflow-hidden rounded-lg">
-                  <div className="relative h-44">
+                <div className="relative m-2.5 overflow-hidden rounded-lg">
+                  <div className="relative h-36">
                     <Image
                       src={service.image}
                       alt={service.title}
@@ -33,8 +33,8 @@ export function ServicesSection() {
                     />
                   </div>
                 </div>
-                <div className="px-5 pb-6 pt-2">
-                  <h3 className="mb-2 font-display text-lg font-semibold text-navy">
+                <div className="px-4 pb-5 pt-1">
+                  <h3 className="mb-1.5 font-display text-base font-semibold text-navy">
                     {service.title}
                   </h3>
                   <p className="text-sm leading-relaxed text-graphite/85">

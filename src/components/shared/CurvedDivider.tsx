@@ -44,7 +44,7 @@ export function CurvedWaveDivider({
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 612 100"
         preserveAspectRatio="none"
-        className="block h-12 w-full md:h-16"
+        className="block h-8 w-full md:h-10"
       >
         <path
           d="M0,0v99c22-20.6,28.7-69.7,61.4-69.7c18.8,0,29.1,16.2,38.6,34V0L0,0z"

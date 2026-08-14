@@ -7,7 +7,7 @@ export function FaqSection() {
   return (
     <section className="section-padding section-muted">
       <div className="container-main">
-        <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid gap-8 lg:grid-cols-2 lg:gap-10">
           <ScrollReveal>
             <SectionTitle
               title={
