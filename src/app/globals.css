@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #061d3d;
+  --color-blue: #0a4da2;
+  --color-gold: #d6a514;
+  --color-graphite: #202733;
+  --color-silver: #a7aaad;
+  --font-display: var(--font-montserrat), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+}
+
+:root {
+  --navy: #061d3d;
+  --blue: #0a4da2;
+  --gold: #d6a514;
+  --graphite: #202733;
+  --silver: #a7aaad;
+  --surface-white: #ffffff;
+  --surface-muted: #f7f8fa;
+  --border-subtle: rgba(6, 29, 61, 0.08);
+  --header-height: 80px;
+  --header-height-md: 100px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--graphite);
+  background: var(--surface-white);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+}
+
+.gradient-brand {
+  background: linear-gradient(135deg, var(--navy) 0%, #0a3d7a 50%, var(--blue) 100%);
+}
+
+.gradient-brand-horizontal {
+  background: linear-gradient(90deg, var(--navy) 0%, var(--blue) 100%);
+}
+
+.underline-gold {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.container-main {
+  width: 100%;
+  max-width: 1222px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+}
+
+.section-muted {
+  background-color: var(--surface-muted);
+}
+
+.card-elegant {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 24px rgba(6, 29, 61, 0.06);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card-elegant:hover {
+  box-shadow: 0 8px 32px rgba(6, 29, 61, 0.1);
+}
+
+.logo-plate {
+  background: var(--surface-white);
+  border-radius: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  box-shadow: 0 2px 12px rgba(6, 29, 61, 0.08);
+}
+
+.image-elegant {
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 32px rgba(6, 29, 61, 0.1);
+  overflow: hidden;
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--gold) !important;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--navy) !important;
+}
