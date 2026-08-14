@@ -1,14 +1,12 @@
 import Image from "next/image";
 import { company } from "@/data/company";
 import { homepageImages } from "@/data/homepage-images";
-import { CurvedDivider } from "@/components/shared/CurvedDivider";
-import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { Button } from "@/components/ui/Button";
 
 export function HeroSection() {
   return (
     <section className="relative pt-[var(--header-height)] md:pt-[var(--header-height-md)]">
-      <div className="relative h-[340px] md:h-[480px]">
+      <div className="relative h-[280px] sm:h-[340px] md:h-[420px]">
         <Image
           src={homepageImages.hero}
           alt="MV Infrastructure Solutions — construction and waterproofing projects"
@@ -17,21 +15,19 @@ export function HeroSection() {
           priority
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-navy/40" />
-        <div className="absolute inset-0 bg-gradient-to-t from-white via-transparent to-navy/20" />
-        <div className="absolute inset-0 flex items-center justify-center">
-          <ScrollReveal variant="fade" className="px-4 text-center">
-            <div className="mx-auto mb-4 h-px w-16 bg-gold" />
-            <p className="mb-3 text-xs font-medium uppercase tracking-[0.25em] text-gold md:text-sm">
+        <div className="absolute inset-0 bg-navy/50" />
+        <div className="absolute inset-0 flex items-center">
+          <div className="container-main px-4">
+            <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-gold md:text-sm">
               {company.heroSubtitle}
             </p>
-            <h1 className="font-display text-3xl font-semibold text-white md:text-5xl lg:text-6xl">
+            <h1 className="max-w-3xl font-display text-2xl font-semibold text-white sm:text-4xl md:text-5xl">
               {company.name}
             </h1>
-            <p className="mx-auto mt-4 max-w-xl text-sm font-light text-white/85 md:text-base">
+            <p className="mt-3 max-w-xl text-sm text-white/85 md:text-base">
               {company.tagline}
             </p>
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <div className="mt-5 flex flex-wrap gap-3">
               <Button href="/services" variant="gold">
                 Explore Services
               </Button>
@@ -39,10 +35,9 @@ export function HeroSection() {
                 Contact Us
               </Button>
             </div>
-          </ScrollReveal>
+          </div>
         </div>
       </div>
-      <CurvedDivider fill="#ffffff" />
     </section>
   );
 }

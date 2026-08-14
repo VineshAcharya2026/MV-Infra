@@ -1,50 +1,46 @@
 import Image from "next/image";
 import { team } from "@/data/team";
 import { SectionTitle } from "@/components/ui/SectionTitle";
-import { ScrollReveal } from "@/components/animations/ScrollReveal";
 
 export function LeadershipSection() {
   return (
-    <section className="section-padding">
+    <section className="section-home bg-white">
       <div className="container-main">
-        <ScrollReveal className="mx-auto text-center">
-          <SectionTitle
-            align="center"
-            title={
-              <>
-                Our <span className="font-bold underline-gold">Leadership</span>{" "}
-                Team
-              </>
-            }
-          />
-        </ScrollReveal>
+        <SectionTitle
+          align="center"
+          className="mx-auto"
+          title={
+            <>
+              Our <span className="font-bold underline-gold">Leadership</span>{" "}
+              Team
+            </>
+          }
+        />
 
-        <div className="grid gap-6 md:grid-cols-2">
-          {team.map((member, i) => (
-            <ScrollReveal key={member.id} delay={i * 0.15}>
-              <div className="card-elegant group overflow-hidden !p-0">
-                <div className="relative h-[280px] md:h-[320px]">
-                  <Image
-                    src={member.image}
-                    alt={member.name}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-navy/95 via-navy/30 to-transparent p-6">
-                    <h3 className="font-display text-xl font-semibold text-white">
-                      {member.name}
-                    </h3>
-                    <div className="mt-2 h-px w-16 bg-gold" />
-                    <p className="mb-3 mt-3 text-sm font-medium tracking-wide text-gold">
-                      {member.role}
-                    </p>
-                    <p className="text-sm font-light italic leading-relaxed text-white/85">
-                      &ldquo;{member.quote}&rdquo;
-                    </p>
-                  </div>
-                </div>
+        <div className="grid gap-5 md:grid-cols-2">
+          {team.map((member) => (
+            <article
+              key={member.id}
+              className="card-elegant flex flex-col overflow-hidden sm:flex-row"
+            >
+              <div className="relative h-48 w-full shrink-0 sm:h-auto sm:w-40 md:w-48">
+                <Image
+                  src={member.image}
+                  alt={member.name}
+                  fill
+                  className="object-cover"
+                />
               </div>
-            </ScrollReveal>
+              <div className="flex flex-col justify-center p-5">
+                <h3 className="font-display text-lg font-semibold text-navy">
+                  {member.name}
+                </h3>
+                <p className="text-sm font-medium text-gold">{member.role}</p>
+                <p className="mt-2 text-sm italic leading-relaxed text-graphite/85">
+                  &ldquo;{member.quote}&rdquo;
+                </p>
+              </div>
+            </article>
           ))}
         </div>
       </div>

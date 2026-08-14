@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { ReactNode } from "react";
+import { ReactNode, useEffect, useState } from "react";
 import { slideFromBottom, flipY, fadeIn, viewportOnce } from "@/lib/animations";
 
 type ScrollRevealProps = {
@@ -18,6 +18,12 @@ export function ScrollReveal({
   variant = "slide",
 }: ScrollRevealProps) {
   const reduced = useReducedMotion();
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => setVisible(true), 150);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   const variants =
     variant === "fade"
@@ -28,7 +34,7 @@ export function ScrollReveal({
           ? flipY("right")
           : slideFromBottom;
 
-  if (reduced) {
+  if (reduced || visible) {
     return <div className={className}>{children}</div>;
   }
 

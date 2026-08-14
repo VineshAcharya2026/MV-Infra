@@ -18,7 +18,7 @@ export function SectionTitle({
   const alignClass = align === "center" ? "text-center mx-auto" : "text-left";
 
   return (
-    <div className={`mb-6 max-w-3xl ${alignClass} ${className}`}>
+    <div className={`mb-5 max-w-3xl ${alignClass} ${className}`}>
       {subtitle && (
         <p
           className={`mb-3 text-xs font-medium uppercase tracking-[0.2em] ${

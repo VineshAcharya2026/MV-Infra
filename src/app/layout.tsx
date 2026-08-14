@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Montserrat, Inter } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { SmoothScroll } from "@/components/animations/SmoothScroll";
 import { ScrollToTop } from "@/components/animations/ScrollToTop";
 import { company } from "@/data/company";
 import "./globals.css";
@@ -40,12 +39,10 @@ export default function RootLayout({
       <body
         className={`${montserrat.variable} ${inter.variable} font-body antialiased`}
       >
-        <SmoothScroll>
-          <Header />
-          <main>{children}</main>
-          <Footer />
-          <ScrollToTop />
-        </SmoothScroll>
+        <Header />
+        <main>{children}</main>
+        <Footer />
+        <ScrollToTop />
       </body>
     </html>
   );

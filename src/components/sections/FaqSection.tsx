@@ -1,14 +1,13 @@
 import { faqItems } from "@/data/faq";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { Accordion } from "@/components/ui/Accordion";
-import { ScrollReveal } from "@/components/animations/ScrollReveal";
 
 export function FaqSection() {
   return (
-    <section className="section-padding section-muted">
+    <section className="section-home border-t border-navy/5 bg-white">
       <div className="container-main">
-        <div className="grid gap-8 lg:grid-cols-2 lg:gap-10">
-          <ScrollReveal>
+        <div className="grid gap-6 lg:grid-cols-5 lg:gap-8">
+          <div className="lg:col-span-2">
             <SectionTitle
               title={
                 <>
@@ -17,15 +16,14 @@ export function FaqSection() {
                 </>
               }
             />
-            <p className="leading-relaxed text-graphite/85">
+            <p className="text-sm leading-relaxed text-graphite/85">
               Find answers to common questions about our waterproofing,
-              retrofitting, and flooring services. Contact us for project-specific
-              inquiries.
+              retrofitting, and flooring services.
             </p>
-          </ScrollReveal>
-          <ScrollReveal delay={1}>
-            <Accordion items={faqItems} />
-          </ScrollReveal>
+          </div>
+          <div className="lg:col-span-3">
+            <Accordion items={faqItems.slice(0, 4)} />
+          </div>
         </div>
       </div>
     </section>
